@@ -137,17 +137,35 @@ const diaryData: DiaryItem[] = [
     {
         id: 14,
         content:
-            "测试一下。",
-        date: "2026-11-21 02:32:00",
+            "什么叫在机房电脑玩zmd？",
+        date: "2026-10-23 10:00:00",
+        images: ["/images/diary/14.webp"],
         mood: "🤔",
         tags: ["呟き"]
     },
     {
         id: 15,
         content:
-            "抢到终末回想的我be like: ",
+            "",
+        date: "2026-11-05 13:52:00",
+        images: ["/images/diary/15.webp"],
+        mood: "🥤",
+        tags: ["呟き"]
+    },
+    {
+        id: 16,
+        content:
+            "测试一下。",
+        date: "2026-11-21 02:32:00",
+        mood: "🤔",
+        tags: ["呟き"]
+    },
+    {
+        id: 17,
+        content:
+            "抢到终末回响的我be like: ",
         date: "2026-11-29 19:01:00",
-        images: ["/images/diary/15.gif"],
+        images: ["/images/diary/17.gif"],
         mood: "😎",
         tags: ["呟き"]
     }

@@ -32,7 +32,7 @@ export const friendsData: FriendItem[] = [
         id: 2,
         title: "明日方舟",
         imgurl: "/images/friends/Arknights.webp",
-        desc: "Glory to Arknights",
+        desc: "Glory to Arknights 🫡",
         siteurl: "https://ak.hypergryph.com/",
         tags: ["Game"]
     },
@@ -40,7 +40,7 @@ export const friendsData: FriendItem[] = [
         id: 3,
         title: "明日方舟：终末地",
         imgurl: "/images/friends/Endfield.webp",
-        desc: "Glory to Endfield",
+        desc: "Glory to Endfield 🫡",
         siteurl: "https://endfield.hypergryph.com/",
         tags: ["Game"]
     },
