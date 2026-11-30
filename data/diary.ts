@@ -141,6 +141,15 @@ const diaryData: DiaryItem[] = [
         date: "2026-11-21 02:32:00",
         mood: "🤔",
         tags: ["呟き"]
+    },
+    {
+        id: 15,
+        content:
+            "抢到终末回想的我be like: ",
+        date: "2026-11-29 19:01:00",
+        images: ["/images/diary/15.gif"],
+        mood: "😎",
+        tags: ["呟き"]
     }
 ];
 
