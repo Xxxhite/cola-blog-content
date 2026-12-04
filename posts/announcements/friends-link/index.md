@@ -31,15 +31,15 @@ draft: false
 - **网站链接**: 您的网站完整地址，必须以 `http://` 或 `https://` 开头
 - **网站图标**: 网站的 Logo 或头像图片地址（建议提供 CDN 链接）
 - **网站简介**: 简短的站点介绍（一两句话即可）
-- **网站标签**: 站点的分类标签，如“技术”、“生活”、“博客”等
+- **网站标签**: 站点的分类标签，如“技术”、“生活”、“博客”等，没有也无所谓
 
 **示例格式：**
 ```text
-网站名称：GitHub
-网站链接：https://github.com
-网站图标：https://avatars.githubusercontent.com/u/9919?v=4&s=640
-网站简介：Where the world builds software
-网站标签：Development, Platform
+网站名称：一罐可乐
+网站链接：https://blog.sopak.space
+网站图标：https://blog.sopak.space/images/avatar.webp
+网站简介：随便写点什么
+网站标签：Blog
 ```
 
 ### 申请方式
