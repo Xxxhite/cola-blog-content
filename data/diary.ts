@@ -168,6 +168,18 @@ const diaryData: DiaryItem[] = [
         images: ["/images/diary/17.gif"],
         mood: "😎",
         tags: ["呟き"]
+    },
+    {
+        id: 18,
+        content:
+            "学校机房也干了。（顺便测试多图排版）",
+        date: "2026-12-04 14:22:00",
+        images: [
+            "/images/diary/18_1.webp",
+            "/images/diary/18_2.webp"
+        ],
+        mood: "🤔",
+        tags: ["呟き"]
     }
 ];
 
