@@ -180,6 +180,15 @@ const diaryData: DiaryItem[] = [
         ],
         mood: "🤔",
         tags: ["呟き"]
+    },
+    {
+        id: 19,
+        content:
+            "好有感觉。",
+        date: "2026-12-10 15:35:00",
+        images: ["/images/diary/19.webp"],
+        mood: "🍷",
+        tags: ["呟き"]
     }
 ];
 
