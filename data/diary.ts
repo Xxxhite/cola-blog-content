@@ -189,6 +189,15 @@ const diaryData: DiaryItem[] = [
         images: ["/images/diary/19.webp"],
         mood: "🍷",
         tags: ["呟き"]
+    },
+    {
+        id: 20,
+        content:
+            "你们两个之中有两个很可爱。",
+        date: "2026-12-17 00:03:08",
+        images: ["/images/diary/20.webp"],
+        mood: "🥰",
+        tags: ["呟き"]
     }
 ];
 
