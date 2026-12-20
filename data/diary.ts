@@ -198,6 +198,24 @@ const diaryData: DiaryItem[] = [
         images: ["/images/diary/20.webp"],
         mood: "🥰",
         tags: ["呟き"]
+    },
+    {
+        id: 21,
+        content:
+            "下雪了。",
+        date: "2026-12-19 17:38:00",
+        images: ["/images/diary/21.webp"],
+        mood: "❄️",
+        tags: ["呟き"]
+    },
+    {
+        id: 22,
+        content:
+            "修了，休了。",
+        date: "2026-12-20 17:38:00",
+        images: ["/images/diary/22.webp"],
+        mood: "😴",
+        tags: ["呟き"]
     }
 ];
 
