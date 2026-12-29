@@ -201,6 +201,13 @@ const diaryData: DiaryItem[] = [
     mood: "😓",
     tags: ["呟き"],
   },
+  {
+    id: 24,
+    content: "我舒服了",
+    date: "2026-12-29 20:50:00",
+    mood: "😎",
+    tags: ["呟き"],
+  },
 ];
 
 // 获取日记列表（按时间倒序）
