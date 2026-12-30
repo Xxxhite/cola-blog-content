@@ -5,7 +5,7 @@ tags: [小说, 爽文, 纯爱]
 category: 这啥
 draft: false
 pinned: false
-encrypted: false
+encrypted: true
 password: "114514"
 ---
 
