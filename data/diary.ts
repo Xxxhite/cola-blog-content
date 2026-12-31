@@ -208,6 +208,14 @@ const diaryData: DiaryItem[] = [
     mood: "😎",
     tags: ["呟き"],
   },
+  {
+    id: 25,
+    content: "",
+    date: "2026-12-31 15:00:00",
+    images: ["/images/diary/25.webp"],
+    mood: "🤔",
+    tags: ["呟き"],
+  },
 ];
 
 // 获取日记列表（按时间倒序）
